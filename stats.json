@@ -25,9 +25,9 @@
    "name": "אדיר",
    "title": "",
    "hours": 6.7,
-   "sessions": 6,
+   "sessions": 7,
    "online": true,
-   "game": "",
+   "game": "GTA",
    "daysAway": 0,
    "latestHour": 0
   },
@@ -246,7 +246,7 @@
    0,
    0,
    0,
-   0,
+   1,
    0,
    0,
    0,
@@ -326,5 +326,5 @@
    }
   }
  ],
- "updated": "2026-11-28T17:52:24.075Z"
+ "updated": "2026-11-28T17:53:28.475Z"
 }
