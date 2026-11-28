@@ -4,7 +4,7 @@
   {
    "name": "אסף",
    "title": "",
-   "hours": 0.8,
+   "hours": 1,
    "sessions": 0,
    "online": true,
    "game": "GTA",
@@ -34,7 +34,7 @@
   {
    "name": "נהוראי",
    "title": "",
-   "hours": 0.5,
+   "hours": 0.7,
    "sessions": 1,
    "online": true,
    "game": "GTA",
@@ -48,7 +48,7 @@
    "sessions": 0,
    "online": false,
    "game": "",
-   "daysAway": 0,
+   "daysAway": 1,
    "latestHour": null
   }
  ],
@@ -56,12 +56,12 @@
   {
    "a": "אסף",
    "b": "נהוראי",
-   "hours": 0.5
+   "hours": 0.7
   }
  ],
  "heat": [
   [
-   82,
+   103,
    0,
    0,
    0,
@@ -258,13 +258,13 @@
   {
    "day": 0,
    "hours": {
-    "אסף": 0.8,
+    "אסף": 1,
     "מלאכי": 0,
     "אדיר": 0,
-    "נהוראי": 0.5,
+    "נהוראי": 0.7,
     "אושרי": 0
    }
   }
  ],
- "updated": "2026-11-28T22:48:22.818Z"
+ "updated": "2026-11-28T22:58:58.879Z"
 }
