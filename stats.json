@@ -5,9 +5,9 @@
    "name": "אסף",
    "title": "",
    "hours": 1.5,
-   "sessions": 0,
+   "sessions": 1,
    "online": true,
-   "game": "",
+   "game": "GTA",
    "daysAway": 0,
    "latestHour": 1
   },
@@ -25,11 +25,11 @@
    "name": "אדיר",
    "title": "",
    "hours": 0,
-   "sessions": 0,
+   "sessions": 1,
    "online": true,
-   "game": "",
+   "game": "GTA",
    "daysAway": 0,
-   "latestHour": null
+   "latestHour": 13
   },
   {
    "name": "נהוראי",
@@ -74,7 +74,7 @@
    0,
    14,
    60,
-   36,
+   39,
    0,
    0,
    0,
@@ -266,5 +266,5 @@
    }
   }
  ],
- "updated": "2026-11-29T11:35:34.103Z"
+ "updated": "2026-11-29T11:36:38.639Z"
 }
