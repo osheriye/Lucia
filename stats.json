@@ -4,7 +4,7 @@
   {
    "name": "אסף",
    "title": "",
-   "hours": 4.4,
+   "hours": 4.5,
    "sessions": 3,
    "online": true,
    "game": "GTA",
@@ -35,9 +35,9 @@
    "name": "נהוראי",
    "title": "",
    "hours": 2.6,
-   "sessions": 1,
+   "sessions": 2,
    "online": true,
-   "game": "",
+   "game": "GTA",
    "daysAway": 0,
    "latestHour": 2
   },
@@ -109,7 +109,7 @@
    0,
    7,
    59,
-   2
+   4
   ],
   [
    0,
@@ -291,5 +291,5 @@
    }
   }
  ],
- "updated": "2026-11-29T21:01:15.645Z"
+ "updated": "2026-11-29T21:02:20.536Z"
 }
