@@ -24,12 +24,12 @@
   {
    "name": "אדיר",
    "title": "",
-   "hours": 3.4,
+   "hours": 3.6,
    "sessions": 1,
    "online": true,
    "game": "GTA",
    "daysAway": 0,
-   "latestHour": 16
+   "latestHour": 17
   },
   {
    "name": "נהוראי",
@@ -44,19 +44,19 @@
   {
    "name": "אושרי",
    "title": "",
-   "hours": 2.9,
+   "hours": 3,
    "sessions": 1,
    "online": true,
    "game": "GTA",
    "daysAway": 0,
-   "latestHour": 16
+   "latestHour": 17
   }
  ],
  "pairs": [
   {
    "a": "אדיר",
    "b": "אושרי",
-   "hours": 2.9
+   "hours": 3.1
   },
   {
    "a": "אדיר",
@@ -103,7 +103,7 @@
    160,
    121,
    156,
-   0,
+   21,
    0,
    0,
    0,
@@ -285,11 +285,11 @@
    "hours": {
     "אסף": 3.3,
     "מלאכי": 1.9,
-    "אדיר": 3.4,
+    "אדיר": 3.6,
     "נהוראי": 2.6,
-    "אושרי": 2.9
+    "אושרי": 3
    }
   }
  ],
- "updated": "2026-11-29T14:59:55.599Z"
+ "updated": "2026-11-29T15:10:30.098Z"
 }
