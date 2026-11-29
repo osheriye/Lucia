@@ -4,7 +4,7 @@
   {
    "name": "אסף",
    "title": "",
-   "hours": 5.1,
+   "hours": 5.2,
    "sessions": 3,
    "online": true,
    "game": "GTA",
@@ -27,7 +27,7 @@
    "hours": 3.7,
    "sessions": 1,
    "online": true,
-   "game": "",
+   "game": "EA SPORTS FC 27",
    "daysAway": 0,
    "latestHour": 17
   },
@@ -61,7 +61,7 @@
   {
    "a": "אסף",
    "b": "נהוראי",
-   "hours": 1.9
+   "hours": 2
   },
   {
    "a": "אדיר",
@@ -109,7 +109,7 @@
    0,
    7,
    59,
-   85
+   89
   ],
   [
    0,
@@ -291,5 +291,5 @@
    }
   }
  ],
- "updated": "2026-11-29T21:42:40.725Z"
+ "updated": "2026-11-29T21:44:49.002Z"
 }
