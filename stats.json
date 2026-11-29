@@ -26,7 +26,7 @@
    "title": "",
    "hours": 3.7,
    "sessions": 1,
-   "online": false,
+   "online": true,
    "game": "",
    "daysAway": 0,
    "latestHour": 17
@@ -109,7 +109,7 @@
    0,
    7,
    59,
-   83
+   85
   ],
   [
    0,
@@ -291,5 +291,5 @@
    }
   }
  ],
- "updated": "2026-11-29T21:41:36.186Z"
+ "updated": "2026-11-29T21:42:40.725Z"
 }
