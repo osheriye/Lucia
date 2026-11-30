@@ -26,8 +26,8 @@
    "title": "",
    "hours": 3.7,
    "sessions": 1,
-   "online": true,
-   "game": "EA SPORTS FC 27",
+   "online": false,
+   "game": "",
    "daysAway": 1,
    "latestHour": 17
   },
@@ -311,5 +311,5 @@
    }
   }
  ],
- "updated": "2026-11-30T22:23:50.366Z"
+ "updated": "2026-11-30T22:40:06.998Z"
 }
