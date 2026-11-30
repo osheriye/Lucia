@@ -35,9 +35,9 @@
    "name": "נהוראי",
    "title": "",
    "hours": 4.3,
-   "sessions": 2,
-   "online": false,
-   "game": "",
+   "sessions": 3,
+   "online": true,
+   "game": "GTA",
    "daysAway": 0,
    "latestHour": 2
   },
@@ -132,7 +132,7 @@
    59,
    59,
    25,
-   0,
+   1,
    0,
    0,
    0
@@ -301,5 +301,5 @@
    }
   }
  ],
- "updated": "2026-11-30T18:41:02.663Z"
+ "updated": "2026-11-30T18:48:28.148Z"
 }
