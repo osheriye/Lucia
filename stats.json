@@ -15,9 +15,9 @@
    "name": "מלאכי",
    "title": "",
    "hours": 11.4,
-   "sessions": 4,
+   "sessions": 5,
    "online": true,
-   "game": "",
+   "game": "GTA",
    "daysAway": 0,
    "latestHour": 4
   },
@@ -160,7 +160,7 @@
    57,
    59,
    91,
-   67,
+   69,
    0
   ],
   [
@@ -311,5 +311,5 @@
    }
   }
  ],
- "updated": "2026-12-01T20:36:46.529Z"
+ "updated": "2026-12-01T20:37:51.035Z"
 }
