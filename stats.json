@@ -5,9 +5,9 @@
    "name": "אסף",
    "title": "",
    "hours": 13,
-   "sessions": 19,
+   "sessions": 20,
    "online": true,
-   "game": "",
+   "game": "GTA",
    "daysAway": 0,
    "latestHour": 1
   },
@@ -194,7 +194,7 @@
    130,
    58,
    15,
-   0,
+   1,
    0,
    0,
    0
@@ -331,5 +331,5 @@
    }
   }
  ],
- "updated": "2026-12-02T18:03:13.228Z"
+ "updated": "2026-12-02T18:04:17.657Z"
 }
