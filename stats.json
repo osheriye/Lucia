@@ -27,7 +27,7 @@
    "hours": 3.7,
    "sessions": 1,
    "online": true,
-   "game": "",
+   "game": "EA SPORTS FC 27",
    "daysAway": 3,
    "latestHour": 17
   },
@@ -44,7 +44,7 @@
   {
    "name": "אושרי",
    "title": "",
-   "hours": 12.9,
+   "hours": 13,
    "sessions": 3,
    "online": true,
    "game": "GTA",
@@ -192,7 +192,7 @@
    153,
    178,
    130,
-   52,
+   55,
    0,
    0,
    0,
@@ -331,5 +331,5 @@
    }
   }
  ],
- "updated": "2026-12-02T16:53:08.501Z"
+ "updated": "2026-12-02T16:56:20.101Z"
 }
