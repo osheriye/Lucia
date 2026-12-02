@@ -14,7 +14,7 @@
   {
    "name": "מלאכי",
    "title": "",
-   "hours": 13.4,
+   "hours": 13.6,
    "sessions": 6,
    "online": true,
    "game": "GTA",
@@ -45,10 +45,10 @@
    "name": "אושרי",
    "title": "",
    "hours": 7.9,
-   "sessions": 2,
-   "online": false,
-   "game": "",
-   "daysAway": 1,
+   "sessions": 3,
+   "online": true,
+   "game": "GTA",
+   "daysAway": 0,
    "latestHour": 19
   }
  ],
@@ -182,7 +182,7 @@
    0,
    0,
    3,
-   64,
+   71,
    0,
    0,
    0,
@@ -319,12 +319,12 @@
    "day": 3,
    "hours": {
     "אסף": 11,
-    "מלאכי": 13.4,
+    "מלאכי": 13.5,
     "אדיר": 3.7,
     "נהוראי": 12,
     "אושרי": 7.9
    }
   }
  ],
- "updated": "2026-12-02T11:42:02.230Z"
+ "updated": "2026-12-02T11:48:46.480Z"
 }
