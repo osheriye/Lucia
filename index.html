@@ -303,6 +303,18 @@ body.cardmode{background:#1a0f2e;overflow:visible}
 #cardOut .pcard h3{font-size:34px;margin:4px 0}#cardOut .pcard q{display:block;color:var(--mute);font-size:19px;margin-bottom:10px}
 #cardOut .pcard ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;text-align:right}
 #cardOut .pcard li{background:#0e0820;border-radius:12px;padding:10px 14px;font-size:18px}#cardOut .pcard li span{display:block;color:var(--mute);font-size:13px}
+.tmr{font-size:.8em;opacity:.8;font-variant-numeric:tabular-nums}
+.mini{display:flex;gap:6px;align-items:flex-end;justify-content:center;margin:10px 0 4px;min-height:80px}
+.mini div{display:flex;flex-direction:column;align-items:center;gap:3px}.mini i{display:block;width:16px;border-radius:5px 5px 2px 2px;opacity:.9}.mini small{font-size:10px;opacity:.7}
+.hof .rec{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-bottom:14px}
+.hof .rec>div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:3px}
+.hof .rec small{opacity:.65;font-size:.8em}.hof .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.hof h3{margin:0 0 8px;font-size:1.05em}.kings{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.kings li{display:grid;grid-template-columns:52px 1fr auto;gap:8px;align-items:center;background:rgba(255,255,255,.06);border-radius:10px;padding:8px 10px}
+.kings li span:first-child{opacity:.7;font-size:.85em}
+.juke{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.song{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.song iframe{width:100%;height:152px;border:0;border-radius:10px;background:rgba(0,0,0,.25)}.song a{font-size:.85em;opacity:.8;color:inherit}
 </style>
 </head>
 <body>
@@ -434,6 +446,18 @@ body.cardmode{background:#1a0f2e;overflow:visible}
 
 
   <section>
+    <h2>🏛️ היכל התהילה</h2>
+    <p class="sub">כל מלכי השבוע, והשיאים של כל הזמנים.</p>
+    <div class="hof" id="hof"></div>
+  </section>
+
+  <section>
+    <h2>🎵 הג'וקבוקס של הצוות</h2>
+    <p class="sub">השירים של צוות לוסיה.</p>
+    <div class="juke" id="juke"></div>
+  </section>
+
+  <section>
     <h2>שעות השבוע</h2>
     <p class="sub">מיום ראשון ועד עכשיו.</p>
     <div class="bars" id="bars"></div>
@@ -516,10 +540,10 @@ const $=id=>document.getElementById(id);
 let lastData=null,lastSample=false;
 function render(data,isSample){
   lastData=data;lastSample=isSample;
-  const crew=(Array.isArray(data.members)?data.members:[]).map((m,i)=>({name:String(m.name||"?"),hours:num(m.hours),sessions:num(m.sessions),online:!!m.online,game:String(m.game||""),title:String(m.title||""),daysAway:m.daysAway==null?null:num(m.daysAway),latestHour:m.latestHour==null?null:num(m.latestHour),c:(PROFILES[String(m.name)]||{}).color||COLORS[i%COLORS.length],icon:(PROFILES[String(m.name)]||{}).icon||""}));
+  const crew=(Array.isArray(data.members)?data.members:[]).map((m,i)=>({name:String(m.name||"?"),hours:num(m.hours),sessions:num(m.sessions),online:!!m.online,game:String(m.game||""),title:String(m.title||""),daysAway:m.daysAway==null?null:num(m.daysAway),latestHour:m.latestHour==null?null:num(m.latestHour),since:m.since?num(m.since):null,c:(PROFILES[String(m.name)]||{}).color||COLORS[i%COLORS.length],icon:(PROFILES[String(m.name)]||{}).icon||""}));
   const sorted=crew.slice().sort((a,b)=>b.hours-a.hours);
   const inGta=crew.filter(m=>m.online&&m.game==="GTA"),other=crew.filter(m=>m.online&&m.game!=="GTA");
-  $("online").innerHTML=`<span><span class="dot"></span>ב-GTA עכשיו:</span>${inGta.map(m=>`<span class="chip">${esc(m.name)}</span>`).join("")||"<span>אף אחד</span>"}${other.length?`<span>· מחוברים: ${other.map(m=>esc(m.name)+(m.game?" ("+esc(m.game)+")":"")).join(", ")}</span>`:""}`;
+  $("online").innerHTML=`<span><span class="dot"></span>ב-GTA עכשיו:</span>${inGta.map(m=>`<span class="chip">${esc(m.name)}${m.since?` <span class="tmr" data-since="${m.since}">${since(m.since)}</span>`:""}</span>`).join("")||"<span>אף אחד</span>"}${other.length?`<span>· מחוברים: ${other.map(m=>esc(m.name)+(m.game?" ("+esc(m.game)+")":"")).join(", ")}</span>`:""}`;
   const total=sorted.reduce((t,m)=>t+m.hours,0),k=sorted[0];
   certKing=k&&k.hours>0?k:null;certTotal=total;$("certBtn").style.display=certKing?"":"none";
   $("king").innerHTML=k&&k.hours>0?`<div class="crown">${esc(k.name[0])}</div><div><b>${esc(k.name)}</b><div class="stats"><div><strong>${k.hours} ש'</strong>השבוע</div><div><strong>${k.sessions}</strong>כניסות</div><div><strong>${Math.round(k.hours/total*100)}%</strong>מכל השעות של החבורה</div></div></div>`:`<div class="crown">?</div><div><b>עוד אין מלך</b><div class="stats">השבוע רק התחיל. מי ייכנס ראשון?</div></div>`;
@@ -536,12 +560,21 @@ function render(data,isSample){
   archiveRender(data);
   dxRender(crew);
   themeRender(crew);
+  hofRender();
+  jukeRender();
   let note="";
   if(isSample) note="כרגע מוצגים נתוני דוגמה. ברגע שהבוט יעלה את הנתונים, יוצגו המספרים האמיתיים.";
   else if(data.updated){const mins=Math.round((Date.now()-new Date(data.updated))/60000);note=`עודכן ${mins<1?"עכשיו":"לפני "+mins+" דק'"} ע"י הבוט.`+(mins>30?" (ייתכן שהמחשב של הבוט כבוי)":"");}
   $("note").textContent=note;
 }
 let lastCrew=[];
+function since(t){const m=Math.max(0,Math.floor((Date.now()-t)/60000));return m<60?`${m} דק'`:`${Math.floor(m/60)}:${String(m%60).padStart(2,"0")}`}
+setInterval(()=>document.querySelectorAll(".tmr[data-since]").forEach(e=>{e.textContent=since(+e.dataset.since)}),30000);
+/* weeks = history + this week, as [{week, hours:{name:h}}] */
+function allWeeks(){const d=lastData||{};const h=Array.isArray(d.history)?d.history.slice():[];const cur={week:d.week||"",hours:{}};(d.members||[]).forEach(m=>{cur.hours[m.name]=num(m.hours)});if(!h.some(w=>w.week===cur.week))h.push(cur);return h.filter(w=>w&&w.hours)}
+function kingOf(w){let k=null;for(const [n,v] of Object.entries(w.hours||{}))if(v>0&&(!k||v>k[1]))k=[n,v];return k}
+function fmtH(h){const m=Math.round(h*60);return m>=60?`${Math.floor(m/60)} ש'${m%60?` ${m%60} ד'`:""}`:`${m} ד'`}
+function wkLabel(w){try{const d=new Date(w+"T00:00:00");return `${d.getDate()}.${d.getMonth()+1}`}catch(e){return w}}
 const rng=seed=>()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const CARD=(()=>{try{const q=new URLSearchParams(location.search);return{kind:q.get("card")||"",who:q.get("who")||"",style:q.get("style")||"",site:q.get("site")||"",seed:+q.get("seed")||0}}catch(e){return{kind:""}}})();
 let VISIT=CARD.seed||Math.floor(Math.random()*1e9); /* מתחלף בכל כניסה לאתר, וגם כשחוזרים ללשונית */
@@ -897,9 +930,30 @@ function funRender(crew){
 
 
 
+/* 🏛️ hall of fame: past kings + records, from the weekly history */
+function hofRender(){
+  const W=allWeeks(),past=W.slice(0,-1).reverse();
+  const kings=past.map(w=>({w:w.week,k:kingOf(w)})).filter(x=>x.k);
+  const tot={};W.forEach(w=>Object.entries(w.hours||{}).forEach(([n,v])=>{tot[n]=(tot[n]||0)+num(v)}));
+  const crowns={};kings.forEach(x=>{crowns[x.k[0]]=(crowns[x.k[0]]||0)+1});
+  let rec=null;W.forEach(w=>Object.entries(w.hours||{}).forEach(([n,v])=>{if(!rec||num(v)>rec.v)rec={n,v:num(v),w:w.week}}));
+  let team=null;W.forEach(w=>{const s=Object.values(w.hours||{}).reduce((a,b)=>a+num(b),0);if(!team||s>team.s)team={s,w:w.week}});
+  const topTot=Object.entries(tot).sort((a,b)=>b[1]-a[1]);
+  const topCrown=Object.entries(crowns).sort((a,b)=>b[1]-a[1])[0];
+  $("hof").innerHTML=`<div class="rec"><div><b>🔥 השבוע הכי חזק</b>${rec?`${esc(rec.n)} · ${fmtH(rec.v)}<small>שבוע ${wkLabel(rec.w)}</small>`:"עוד אין"}</div><div><b>👑 הכי הרבה כתרים</b>${topCrown?`${esc(topCrown[0])} · ${topCrown[1]}`:"עוד אין"}</div><div><b>🤝 השבוע של הצוות</b>${team?`${fmtH(team.s)} ביחד<small>שבוע ${wkLabel(team.w)}</small>`:"עוד אין"}</div></div>
+  <div class="cols"><div><h3>👑 מלכי השבוע</h3><ol class="kings">${kings.length?kings.slice(0,12).map(x=>`<li><span>${wkLabel(x.w)}</span><b>${esc(x.k[0])}</b><span>${fmtH(x.k[1])}</span></li>`).join(""):"<li>המלך הראשון ייקבע בסוף השבוע</li>"}</ol></div>
+  <div><h3>⏱️ סה"כ מאז שהתחלנו</h3><ol class="kings">${topTot.map(([n,v],i)=>`<li><span>${["🥇","🥈","🥉"][i]||i+1}</span><b>${esc(n)}</b><span>${fmtH(v)}</span></li>`).join("")}</ol></div></div>`;
+}
+/* 🎵 crew songs (Suno). Add a song: {t:"שם", id:"suno id"} */
+const SONGS=[{t:"ההמנון של צוות לוסיה",id:"f28bd9af-cc4e-4c41-bddf-61dad3b5440d"},{t:"ההמנון (גרסת אצטדיון)",id:"5f750c16-021b-461a-b129-b7d1b4ec55b9"},{t:"נהוראי על הכביש",id:"716a8f0e-ba5a-4d8f-8347-6d4e88c5f0cc"},{t:"אדיר העצלן",id:"25e914fc-b443-4af8-b8f2-378814a7af0c"},{t:"מלאכי שבוע-שבוע",id:"a2bdd5f7-0f01-449d-9bdf-9613c41e2e9d"},{t:"אסף, הקוד, הילד וטליה",id:"b0055223-bccb-4ce3-b3e7-2c05ce028e1b"},{t:"אושרי מהקצביה",id:"b0404fb1-e588-43bf-bdab-1422c6fbc641"}];
+function jukeRender(){
+  const ks=((lastData||{}).kingSongs||[]).slice().reverse().map(x=>({t:`👑 מלך השבוע ${wkLabel(x.week)}: ${x.king}`,id:x.id}));
+  const all=[...ks,...SONGS],sig=all.map(x=>x.id).join();if(!$("juke")||$("juke").dataset.sig===sig)return;$("juke").dataset.sig=sig;
+  $("juke").innerHTML=all.map(x=>`<div class="song"><b>🎵 ${esc(x.t)}</b><iframe loading="lazy" src="https://suno.com/embed/${x.id}" title="${esc(x.t)}" allow="autoplay; encrypted-media"></iframe><a href="https://suno.com/song/${x.id}" target="_blank" rel="noopener">לפתוח בסונו ↗</a></div>`).join("");
+}
 function openProfile(i){
   const m=lastCrew[i];if(!m)return;const p=PROFILES[m.name]||{};
-  $("dlgBody").innerHTML=`<div class="av" style="background:${m.c}">${esc(m.icon||m.name[0])}</div><h3>${esc(m.name)}</h3>${p.quote?`<q>${esc(p.quote)}</q>`:""}<ul>${p.role?`<li><span>תפקיד בצוות</span>${esc(p.role)}</li>`:""}${p.car?`<li><span>רכב אהוב</span>${esc(p.car)}</li>`:""}<li><span>השבוע</span>${m.hours} שעות · ${m.sessions} כניסות</li><li><span>עכשיו</span>${m.online?esc(m.game||"מחובר"):"לא מחובר"}</li></ul><button type="button" id="dlgClose">סגור</button>`;
+  $("dlgBody").innerHTML=`<div class="av" style="background:${m.c}">${esc(m.icon||m.name[0])}</div><h3>${esc(m.name)}</h3>${p.quote?`<q>${esc(p.quote)}</q>`:""}<ul>${p.role?`<li><span>תפקיד בצוות</span>${esc(p.role)}</li>`:""}${p.car?`<li><span>רכב אהוב</span>${esc(p.car)}</li>`:""}<li><span>השבוע</span>${fmtH(m.hours)} · ${m.sessions} כניסות</li><li><span>עכשיו</span>${m.online?esc(m.game||"מחובר")+(m.since?` · כבר ${since(m.since)}`:""):"לא מחובר"}</li>${(()=>{const W=allWeeks(),tot=W.reduce((t,w)=>t+num((w.hours||{})[m.name]),0),crowns=W.filter((w,i)=>i<W.length-1&&(kingOf(w)||[])[0]===m.name).length,best=W.reduce((b,w)=>Math.max(b,num((w.hours||{})[m.name])),0);const pr=((lastData||{}).pairs||[]).filter(x=>x.a===m.name||x.b===m.name).sort((x,y)=>y.hours-x.hours)[0];return `<li><span>סה"כ מאז שהתחלנו</span>${fmtH(tot)}</li><li><span>👑 כתרים</span>${crowns}</li><li><span>השבוע הכי חזק</span>${fmtH(best)}</li>${pr?`<li><span>החבר הכי קבוע</span>${esc(pr.a===m.name?pr.b:pr.a)} · ${fmtH(pr.hours)} ביחד</li>`:""}${m.latestHour!=null?`<li><span>הכי מאוחר השבוע</span>${String(m.latestHour).padStart(2,"0")}:00</li>`:""}</ul><div class="mini">${W.slice(-8).map(w=>{const v=num((w.hours||{})[m.name]),mx=Math.max(...W.slice(-8).map(x=>num((x.hours||{})[m.name])),.1);return `<div title="${wkLabel(w.week)}: ${fmtH(v)}"><i style="height:${Math.max(4,Math.round(v/mx*60))}px;background:${m.c}"></i><small>${wkLabel(w.week)}</small></div>`}).join("")}</div><ul style="display:none">`})()}</ul><button type="button" id="dlgClose">סגור</button>`;
   const d=$("dlg");try{d.showModal()}catch(e){d.setAttribute("open","")}
   $("dlgClose").addEventListener("click",()=>{try{d.close()}catch(e){d.removeAttribute("open")}});
 }
