@@ -38,23 +38,23 @@
    "name": "נהוראי",
    "title": "",
    "hours": 12.1,
-   "sessions": 4,
+   "sessions": 5,
    "online": true,
-   "game": "",
-   "daysAway": 1,
+   "game": "GTA",
+   "daysAway": 0,
    "latestHour": 2,
-   "since": null
+   "since": 1796316912650
   },
   {
    "name": "אושרי",
    "title": "",
-   "hours": 16.8,
+   "hours": 16.9,
    "sessions": 4,
-   "online": true,
-   "game": "GTA",
+   "online": false,
+   "game": "",
    "daysAway": 0,
    "latestHour": 19,
-   "since": 1796306469857
+   "since": null
   }
  ],
  "pairs": [
@@ -96,6 +96,11 @@
   {
    "a": "מלאכי",
    "b": "אדיר",
+   "hours": 0.1
+  },
+  {
+   "a": "נהוראי",
+   "b": "אושרי",
    "hours": 0.1
   }
  ],
@@ -223,7 +228,7 @@
    66,
    119,
    110,
-   53,
+   59,
    22,
    38,
    28,
@@ -342,10 +347,10 @@
     "מלאכי": 21.1,
     "אדיר": 3.7,
     "נהוראי": 12,
-    "אושרי": 16.7
+    "אושרי": 16.8
    }
   }
  ],
  "kingSongs": [],
- "updated": "2026-12-03T16:54:11.310Z"
+ "updated": "2026-12-03T16:57:22.428Z"
 }
