@@ -17,11 +17,11 @@
    "title": "",
    "hours": 19,
    "sessions": 7,
-   "online": true,
-   "game": "GTA",
+   "online": false,
+   "game": "",
    "daysAway": 0,
    "latestHour": 4,
-   "since": 1796294505536
+   "since": null
   },
   {
    "name": "אדיר",
@@ -219,7 +219,7 @@
    0,
    19,
    56,
-   11,
+   15,
    0,
    0,
    0,
@@ -347,5 +347,5 @@
   }
  ],
  "kingSongs": [],
- "updated": "2026-12-03T12:13:16.048Z"
+ "updated": "2026-12-03T12:17:29.553Z"
 }
