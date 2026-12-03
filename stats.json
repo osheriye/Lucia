@@ -5,12 +5,12 @@
    "name": "אסף",
    "title": "",
    "hours": 14.1,
-   "sessions": 20,
-   "online": false,
-   "game": "",
-   "daysAway": 1,
+   "sessions": 21,
+   "online": true,
+   "game": "GTA",
+   "daysAway": 0,
    "latestHour": 1,
-   "since": null
+   "since": 1796329902851
   },
   {
    "name": "מלאכי",
@@ -37,7 +37,7 @@
   {
    "name": "נהוראי",
    "title": "",
-   "hours": 15.6,
+   "hours": 15.7,
    "sessions": 5,
    "online": true,
    "game": "GTA",
@@ -232,7 +232,7 @@
    109,
    159,
    148,
-   115,
+   120,
    32
   ],
   [
@@ -346,11 +346,11 @@
     "אסף": 13.9,
     "מלאכי": 21.1,
     "אדיר": 3.7,
-    "נהוראי": 15.5,
+    "נהוראי": 15.6,
     "אושרי": 19.7
    }
   }
  ],
  "kingSongs": [],
- "updated": "2026-12-03T20:27:07.827Z"
+ "updated": "2026-12-03T20:31:46.526Z"
 }
