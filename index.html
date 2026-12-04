@@ -392,7 +392,7 @@ body.cardmode{background:#1a0f2e;overflow:visible}
 
   <section data-t="now">
     <div class="night">
-      <div><span id="nightLabel">🏆 הסיכום השבועי בוואטסאפ בעוד</span><b id="nightText">מוצאי שבת, 21:00</b></div>
+      <div><span id="nightLabel">🏆 הסיכום השבועי בוואטסאפ בעוד</span><b id="nightText">מוצאי שבת</b></div>
       <div class="cd" id="cd"></div>
     </div>
   </section>
@@ -589,7 +589,7 @@ const num=v=>{const n=Number(v);return Number.isFinite(n)?n:0};
 const $=id=>document.getElementById(id);
 let lastData=null,lastSample=false;
 function render(data,isSample){
-  lastData=data;lastSample=isSample;
+  lastData=data;lastSample=isSample;if(data.nextSummary)NEXT_SUM=+data.nextSummary;tick&&tick();
   const crew=(Array.isArray(data.members)?data.members:[]).map((m,i)=>({name:String(m.name||"?"),hours:num(m.hours),sessions:num(m.sessions),online:!!m.online,game:String(m.game||""),title:String(m.title||""),daysAway:m.daysAway==null?null:num(m.daysAway),latestHour:m.latestHour==null?null:num(m.latestHour),since:m.since?num(m.since):null,c:(PROFILES[String(m.name)]||{}).color||COLORS[i%COLORS.length],icon:(PROFILES[String(m.name)]||{}).icon||""}));
   const sorted=crew.slice().sort((a,b)=>b.hours-a.hours);
   const inGta=crew.filter(m=>m.online&&m.game==="GTA"),other=crew.filter(m=>m.online&&m.game!=="GTA");
@@ -1114,11 +1114,14 @@ function openProfile(i){
 $("crew").addEventListener("click",e=>{const c=e.target.closest(".card");if(c)openProfile(+c.dataset.i)});
 $("crew").addEventListener("keydown",e=>{const c=e.target.closest(".card");if(c&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openProfile(+c.dataset.i)}});
 function nextAt(day,hour){const n=new Date(),t=new Date(n);t.setHours(hour,0,0,0);t.setDate(n.getDate()+((day-n.getDay()+7)%7));if(t<=n)t.setDate(t.getDate()+7);return t}
+// the summary comes ~45 min after Shabbat goes out; the bot sends the exact time (nextSummary)
+var NEXT_SUM=null;
 function tick(){
-  const ev=NIGHT||{day:6,hour:21,text:"מוצאי שבת, 21:00"};
+  const ns=NEXT_SUM&&NEXT_SUM>Date.now()?new Date(NEXT_SUM):null;
+  const ev=NIGHT||{day:6,hour:18,text:"מוצאי שבת"};
   if(NIGHT)$("nightLabel").textContent="🎮 ערב המשחק הבא בעוד";
-  $("nightText").textContent=ev.text;
-  let s=Math.max(0,Math.floor((nextAt(ev.day,ev.hour)-new Date())/1000));
+  $("nightText").textContent=!NIGHT&&ns?`מוצאי שבת, ${ns.toLocaleTimeString("he-IL",{hour:"2-digit",minute:"2-digit"})}`:ev.text;
+  let s=Math.max(0,Math.floor(((!NIGHT&&ns?ns:nextAt(ev.day,ev.hour))-new Date())/1000));
   const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);
   $("cd").innerHTML=[[d,"ימים"],[h,"שעות"],[m,"דקות"]].map(([v,l])=>`<div><strong>${v}</strong><span>${l}</span></div>`).join("");
 }
