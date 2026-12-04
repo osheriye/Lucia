@@ -37,13 +37,13 @@
   {
    "name": "נהוראי",
    "title": "",
-   "hours": 20.3,
+   "hours": 20.4,
    "sessions": 6,
-   "online": true,
-   "game": "GTA",
+   "online": false,
+   "game": "",
    "daysAway": 0,
    "latestHour": 2,
-   "since": 1796389427922
+   "since": null
   },
   {
    "name": "אושרי",
@@ -253,7 +253,7 @@
    74,
    80,
    59,
-   47,
+   52,
    0,
    78,
    119,
@@ -362,5 +362,5 @@
   }
  ],
  "kingSongs": [],
- "updated": "2026-12-04T15:45:47.008Z"
+ "updated": "2026-12-04T15:51:04.455Z"
 }
