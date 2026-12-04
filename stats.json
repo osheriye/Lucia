@@ -39,11 +39,11 @@
    "title": "",
    "hours": 23,
    "sessions": 7,
-   "online": true,
-   "game": "GTA",
+   "online": false,
+   "game": "",
    "daysAway": 0,
    "latestHour": 2,
-   "since": 1796403643176
+   "since": null
   },
   {
    "name": "אושרי",
@@ -257,7 +257,7 @@
    0,
    137,
    180,
-   192,
+   195,
    179,
    180
   ],
@@ -364,5 +364,5 @@
  "kingSongs": [],
  "nextSummary": 1796486401017,
  "lastWeek": null,
- "updated": "2026-12-04T19:37:26.310Z"
+ "updated": "2026-12-04T19:40:37.274Z"
 }
