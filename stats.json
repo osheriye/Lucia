@@ -49,12 +49,12 @@
    "name": "אושרי",
    "title": "",
    "hours": 19.8,
-   "sessions": 5,
+   "sessions": 6,
    "online": true,
-   "game": "",
+   "game": "GTA",
    "daysAway": 0,
    "latestHour": 22,
-   "since": null
+   "since": 1796373677534
   }
  ],
  "pairs": [
@@ -246,7 +246,7 @@
    0,
    0,
    0,
-   0,
+   3,
    0,
    0,
    0,
@@ -362,5 +362,5 @@
   }
  ],
  "kingSongs": [],
- "updated": "2026-12-04T08:40:16.174Z"
+ "updated": "2026-12-04T08:43:27.416Z"
 }
