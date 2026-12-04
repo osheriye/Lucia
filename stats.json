@@ -28,8 +28,8 @@
    "title": "",
    "hours": 3.7,
    "sessions": 1,
-   "online": true,
-   "game": "EA SPORTS FC 27",
+   "online": false,
+   "game": "",
    "daysAway": 5,
    "latestHour": 17,
    "since": null
@@ -364,5 +364,5 @@
  "kingSongs": [],
  "nextSummary": 1796486401017,
  "lastWeek": null,
- "updated": "2026-12-04T16:41:44.659Z"
+ "updated": "2026-12-04T16:44:54.438Z"
 }
