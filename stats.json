@@ -48,13 +48,13 @@
   {
    "name": "אושרי",
    "title": "",
-   "hours": 25.2,
+   "hours": 25.4,
    "sessions": 7,
-   "online": true,
-   "game": "GTA",
+   "online": false,
+   "game": "",
    "daysAway": 0,
    "latestHour": 22,
-   "since": 1796462436308
+   "since": null
   }
  ],
  "pairs": [
@@ -275,7 +275,7 @@
    0,
    36,
    55,
-   11,
+   19,
    0,
    0,
    0,
@@ -367,12 +367,12 @@
     "מלאכי": 23.4,
     "אדיר": 3.7,
     "נהוראי": 22.9,
-    "אושרי": 25.1
+    "אושרי": 25.2
    }
   }
  ],
  "kingSongs": [],
  "nextSummary": 1796486401017,
  "lastWeek": null,
- "updated": "2026-12-05T11:09:53.553Z"
+ "updated": "2026-12-05T11:18:20.823Z"
 }
