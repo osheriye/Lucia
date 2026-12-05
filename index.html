@@ -392,7 +392,7 @@ body.cardmode{background:#1a0f2e;overflow:visible}
 
   <section data-t="now">
     <div class="night">
-      <div><span id="nightLabel">🏆 הסיכום השבועי בוואטסאפ בעוד</span><b id="nightText">מוצאי שבת</b></div>
+      <div><span id="nightLabel">🏆 הסיכום השבועי בוואטסאפ בעוד</span><b id="nightText">שישי, לפני שבת</b></div>
       <div class="cd" id="cd"></div>
     </div>
   </section>
@@ -1010,7 +1010,7 @@ function tvRender(){
   const pl=(m,o)=>`<div class="pl${o?"":" off"}"><div class="av" style="background:${m.c}">${esc(m.icon||m.name[0])}</div><div><b>${esc(m.name)}</b><span>${o?`GTA${m.since?` · כבר <i data-since="${m.since}" style="font-style:normal">${since(m.since)}</i>`:""}`:esc(away(m))}</span></div></div>`;
   const W=allWeeks(),sum=w=>Object.values(w.hours||{}).reduce((a,b)=>a+num(b),0),now=W.length?sum(W[W.length-1]):0,best=W.slice(0,-1).reduce((b,w)=>Math.max(b,sum(w)),0),top=Math.max(best,now,1)*1.08;
   const k=sorted[0],second=sorted[1],gap=k&&second?k.hours-second.hours:0;
-  const end=new Date();end.setDate(end.getDate()+(6-end.getDay()));end.setHours(23,59,0,0);const left=Math.max(0,end-new Date()),dl=Math.floor(left/864e5),hl=Math.floor(left%864e5/36e5);
+  const end=NEXT_SUM&&NEXT_SUM>Date.now()?new Date(NEXT_SUM):(()=>{const e=new Date();e.setDate(e.getDate()+((5-e.getDay()+7)%7));e.setHours(16,0,0,0);return e})();const left=Math.max(0,end-new Date()),dl=Math.floor(left/864e5),hl=Math.floor(left%864e5/36e5);
   $("tv").innerHTML=`<div class="tt"><h1>🏎️ צוות לוסיה <span class="lv">● LIVE</span></h1><div class="clk" id="tvClk">${new Date().toLocaleTimeString("he-IL",{hour:"2-digit",minute:"2-digit"})}</div></div>
   <div class="gr"><div class="pn"><h2>🟢 ב-GTA עכשיו · ${on.length}</h2><div class="on">${on.map(m=>pl(m,1)).join("")}${rest.slice(0,Math.max(0,6-on.length)).map(m=>pl(m,0)).join("")}</div>
    <h2 style="margin-top:auto;padding-top:2vh">🤝 מד החבורה · ${fmtH(now)}${best?` מתוך שיא ${fmtH(best)}`:""}</h2><div class="mt"><i style="width:${Math.min(100,Math.round(now/top*100))}%"></i>${best?`<em style="right:${Math.round(best/top*100)}%"></em>`:""}</div>
@@ -1060,7 +1060,7 @@ function gmRender(){
   const now=W.length?sum(W[W.length-1]):0,past=W.slice(0,-1),best=past.reduce((b,w)=>Math.max(b,sum(w)),0),last=past.length?sum(past[past.length-1]):0;
   const top=Math.max(best,now,1)*1.08,pc=v=>Math.min(100,Math.round(v/top*100));
   const rec=best>0&&now>best,gap=best-now;
-  const day=new Date().getDay(),left=6-day;
+  const day=new Date().getDay(),left=Math.max(0,5-day);
   const msg=!best?"השבוע הראשון: כל שעה היא שיא 😎":rec?`🔥 שיא חדש של הצוות! עקפנו את השיא ב-${fmtH(now-best)}`:gap<3?`😱 עוד ${fmtH(gap)} בלבד לשיא של כל הזמנים`:`חסרות ${fmtH(gap)} לשיא${left>0?` · נשארו ${left} ימים`:" · היום היום האחרון"}`;
   const vs=last?(now>=last?`⬆️ כבר יותר משבוע שעבר (${fmtH(last)})`:`שבוע שעבר בסוף: ${fmtH(last)}`):"";
   const el=$("gmeter");el.classList.toggle("rec",rec);
@@ -1118,9 +1118,9 @@ function nextAt(day,hour){const n=new Date(),t=new Date(n);t.setHours(hour,0,0,0
 var NEXT_SUM=null;
 function tick(){
   const ns=NEXT_SUM&&NEXT_SUM>Date.now()?new Date(NEXT_SUM):null;
-  const ev=NIGHT||{day:6,hour:18,text:"מוצאי שבת"};
+  const ev=NIGHT||{day:5,hour:15,text:"שישי, לפני שבת"};
   if(NIGHT)$("nightLabel").textContent="🎮 ערב המשחק הבא בעוד";
-  $("nightText").textContent=!NIGHT&&ns?`מוצאי שבת, ${ns.toLocaleTimeString("he-IL",{hour:"2-digit",minute:"2-digit"})}`:ev.text;
+  $("nightText").textContent=!NIGHT&&ns?`שישי, ${ns.toLocaleTimeString("he-IL",{hour:"2-digit",minute:"2-digit"})}`:ev.text;
   let s=Math.max(0,Math.floor(((!NIGHT&&ns?ns:nextAt(ev.day,ev.hour))-new Date())/1000));
   const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);
   $("cd").innerHTML=[[d,"ימים"],[h,"שעות"],[m,"דקות"]].map(([v,l])=>`<div><strong>${v}</strong><span>${l}</span></div>`).join("");
