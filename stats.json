@@ -38,12 +38,12 @@
    "name": "נהוראי",
    "title": "",
    "hours": 0.7,
-   "sessions": 1,
+   "sessions": 2,
    "online": true,
-   "game": "",
+   "game": "GTA",
    "daysAway": 0,
-   "latestHour": 20,
-   "since": null
+   "latestHour": 21,
+   "since": 1796499948070
   },
   {
    "name": "אושרי",
@@ -237,7 +237,7 @@
    0,
    7,
    104,
-   130,
+   131,
    94,
    60
   ]
@@ -369,5 +369,5 @@
    }
   ]
  },
- "updated": "2026-12-05T19:07:07.002Z"
+ "updated": "2026-12-05T19:45:52.047Z"
 }
