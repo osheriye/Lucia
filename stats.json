@@ -30,7 +30,7 @@
    "sessions": 1,
    "online": false,
    "game": "",
-   "daysAway": 5,
+   "daysAway": 6,
    "latestHour": 17,
    "since": null
   },
@@ -374,5 +374,5 @@
  "kingSongs": [],
  "nextSummary": 1796486401017,
  "lastWeek": null,
- "updated": "2026-12-05T14:01:11.203Z"
+ "updated": "2026-12-05T15:16:07.120Z"
 }
