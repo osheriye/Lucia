@@ -5,12 +5,12 @@
    "name": "אסף",
    "title": "",
    "hours": 0,
-   "sessions": 0,
+   "sessions": 1,
    "online": true,
-   "game": "",
-   "daysAway": 2,
-   "latestHour": null,
-   "since": null
+   "game": "GTA",
+   "daysAway": 0,
+   "latestHour": 0,
+   "since": 1796510632688
   },
   {
    "name": "מלאכי",
@@ -60,7 +60,7 @@
  "pairs": [],
  "heat": [
   [
-   103,
+   106,
    92,
    54,
    0,
@@ -285,5 +285,5 @@
    "title": "👑 אושרי מלך השבוע"
   }
  ],
- "updated": "2026-12-05T22:42:51.237Z"
+ "updated": "2026-12-05T22:46:02.667Z"
 }
