@@ -4,12 +4,12 @@
   {
    "name": "אסף",
    "title": "",
-   "hours": 0.2,
+   "hours": 0.4,
    "sessions": 1,
    "online": true,
    "game": "GTA",
    "daysAway": 0,
-   "latestHour": 0,
+   "latestHour": 1,
    "since": 1796510632688
   },
   {
@@ -19,7 +19,7 @@
    "sessions": 0,
    "online": false,
    "game": "",
-   "daysAway": 1,
+   "daysAway": 2,
    "latestHour": null,
    "since": null
   },
@@ -60,8 +60,8 @@
  "pairs": [],
  "heat": [
   [
-   117,
-   92,
+   120,
+   100,
    54,
    0,
    0,
@@ -269,7 +269,7 @@
   {
    "day": 0,
    "hours": {
-    "אסף": 0.2,
+    "אסף": 0.4,
     "מלאכי": 0,
     "אדיר": 0,
     "נהוראי": 0,
@@ -285,5 +285,5 @@
    "title": "👑 אושרי מלך השבוע"
   }
  ],
- "updated": "2026-12-05T22:56:37.823Z"
+ "updated": "2026-12-05T23:07:13.412Z"
 }
