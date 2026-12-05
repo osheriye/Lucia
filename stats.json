@@ -40,7 +40,7 @@
    "hours": 0.7,
    "sessions": 1,
    "online": true,
-   "game": "",
+   "game": "Fortnite",
    "daysAway": 0,
    "latestHour": 20,
    "since": null
@@ -369,5 +369,5 @@
    }
   ]
  },
- "updated": "2026-12-05T18:55:01.827Z"
+ "updated": "2026-12-05T18:58:36.428Z"
 }
