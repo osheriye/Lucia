@@ -6,7 +6,7 @@
    "title": "",
    "hours": 0,
    "sessions": 0,
-   "online": false,
+   "online": true,
    "game": "",
    "daysAway": 1,
    "latestHour": null,
@@ -37,12 +37,12 @@
   {
    "name": "נהוראי",
    "title": "",
-   "hours": 0.9,
+   "hours": 1,
    "sessions": 2,
    "online": true,
    "game": "GTA",
    "daysAway": 0,
-   "latestHour": 21,
+   "latestHour": 22,
    "since": 1796499948070
   },
   {
@@ -238,7 +238,7 @@
    7,
    104,
    145,
-   94,
+   97,
    60
   ]
  ],
@@ -270,7 +270,7 @@
     "אסף": 0,
     "מלאכי": 0,
     "אדיר": 0,
-    "נהוראי": 0.9,
+    "נהוראי": 1,
     "אושרי": 0
    }
   }
@@ -369,5 +369,5 @@
    }
   ]
  },
- "updated": "2026-12-05T19:59:05.331Z"
+ "updated": "2026-12-05T20:02:17.392Z"
 }
