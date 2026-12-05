@@ -276,7 +276,9 @@
   }
  ],
  "kingSongs": [],
- "nextSummary": 1797091253707,
+ "nextSummary": 1796996741125,
+ "shabbatOut": 1797088733707,
+ "shabbatNow": false,
  "lastWeek": {
   "week": "2026-11-29",
   "endedAt": 1796486631593,
@@ -360,5 +362,5 @@
    }
   ]
  },
- "updated": "2026-12-05T16:07:04.973Z"
+ "updated": "2026-12-05T16:17:15.769Z"
 }
