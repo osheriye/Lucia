@@ -28,8 +28,8 @@
    "title": "",
    "hours": 0,
    "sessions": 0,
-   "online": false,
-   "game": "",
+   "online": true,
+   "game": "EA SPORTS FC 27",
    "daysAway": 6,
    "latestHour": null,
    "since": null
@@ -285,5 +285,5 @@
    "title": "👑 אושרי מלך השבוע"
   }
  ],
- "updated": "2026-12-06T11:18:08.692Z"
+ "updated": "2026-12-06T15:01:55.453Z"
 }
