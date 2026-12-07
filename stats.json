@@ -16,12 +16,12 @@
    "name": "מלאכי",
    "title": "",
    "hours": 0,
-   "sessions": 0,
+   "sessions": 1,
    "online": true,
-   "game": "",
-   "daysAway": 3,
-   "latestHour": null,
-   "since": null
+   "game": "GTA",
+   "daysAway": 0,
+   "latestHour": 16,
+   "since": 1796653896411
   },
   {
    "name": "אדיר",
@@ -102,7 +102,7 @@
    60,
    59,
    39,
-   18,
+   21,
    59,
    59,
    25,
@@ -295,5 +295,5 @@
    "title": "👑 אושרי מלך השבוע"
   }
  ],
- "updated": "2026-12-07T14:30:35.121Z"
+ "updated": "2026-12-07T14:33:46.238Z"
 }
