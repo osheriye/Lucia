@@ -38,12 +38,12 @@
    "name": "נהוראי",
    "title": "",
    "hours": 0,
-   "sessions": 0,
-   "online": false,
-   "game": "",
-   "daysAway": 1,
-   "latestHour": null,
-   "since": null
+   "sessions": 1,
+   "online": true,
+   "game": "GTA",
+   "daysAway": 0,
+   "latestHour": 22,
+   "since": 1796674149664
   },
   {
    "name": "אושרי",
@@ -108,7 +108,7 @@
    83,
    31,
    58,
-   56,
+   57,
    54
   ],
   [
@@ -295,5 +295,5 @@
    "title": "👑 אושרי מלך השבוע"
   }
  ],
- "updated": "2026-12-07T18:21:32.341Z"
+ "updated": "2026-12-07T20:09:13.131Z"
 }
