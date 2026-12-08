@@ -5,12 +5,12 @@
    "name": "אסף",
    "title": "",
    "hours": 2.6,
-   "sessions": 3,
+   "sessions": 4,
    "online": true,
-   "game": "",
-   "daysAway": 1,
+   "game": "GTA",
+   "daysAway": 0,
    "latestHour": 1,
-   "since": null
+   "since": 1796766293314
   },
   {
    "name": "מלאכי",
@@ -135,7 +135,7 @@
    69,
    125,
    112,
-   156
+   157
   ],
   [
    40,
@@ -305,5 +305,5 @@
    "title": "👑 אושרי מלך השבוע"
   }
  ],
- "updated": "2026-12-08T21:40:41.789Z"
+ "updated": "2026-12-08T21:44:56.723Z"
 }
