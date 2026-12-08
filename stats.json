@@ -52,7 +52,7 @@
    "sessions": 0,
    "online": false,
    "game": "",
-   "daysAway": 2,
+   "daysAway": 3,
    "latestHour": null,
    "since": null
   }
@@ -305,5 +305,5 @@
    "title": "👑 אושרי מלך השבוע"
   }
  ],
- "updated": "2026-12-08T04:09:12.976Z"
+ "updated": "2026-12-08T11:17:38.794Z"
 }
