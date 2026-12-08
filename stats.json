@@ -17,11 +17,11 @@
    "title": "",
    "hours": 3.9,
    "sessions": 2,
-   "online": true,
-   "game": "GTA",
+   "online": false,
+   "game": "",
    "daysAway": 0,
    "latestHour": 3,
-   "since": 1796685442141
+   "since": null
   },
   {
    "name": "אדיר",
@@ -115,7 +115,7 @@
    43,
    88,
    120,
-   85,
+   86,
    53,
    0,
    0,
@@ -305,5 +305,5 @@
    "title": "👑 אושרי מלך השבוע"
   }
  ],
- "updated": "2026-12-08T01:24:24.518Z"
+ "updated": "2026-12-08T01:27:59.231Z"
 }
