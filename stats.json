@@ -26,13 +26,13 @@
   {
    "name": "אדיר",
    "title": "",
-   "hours": 1.9,
+   "hours": 2,
    "sessions": 1,
    "online": true,
-   "game": "GTA",
+   "game": "EA SPORTS FC 27",
    "daysAway": 0,
    "latestHour": 18,
-   "since": 1796914685773
+   "since": null
   },
   {
    "name": "נהוראי",
@@ -182,7 +182,7 @@
    66,
    122,
    171,
-   117,
+   118,
    109,
    159,
    148,
@@ -411,5 +411,5 @@
    }
   ]
  },
- "updated": "2026-12-10T16:54:45.635Z"
+ "updated": "2026-12-10T16:58:22.609Z"
 }
