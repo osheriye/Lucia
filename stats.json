@@ -1,48 +1,48 @@
 {
- "week": "2026-12-06",
+ "week": "2026-12-13",
  "members": [
   {
    "name": "אסף",
    "title": "",
-   "hours": 3.5,
-   "sessions": 4,
+   "hours": 0,
+   "sessions": 0,
    "online": false,
    "game": "",
    "daysAway": 2,
-   "latestHour": 1,
+   "latestHour": null,
    "since": null
   },
   {
    "name": "מלאכי",
    "title": "",
-   "hours": 6.7,
-   "sessions": 3,
+   "hours": 0,
+   "sessions": 0,
    "online": false,
    "game": "",
    "daysAway": 2,
-   "latestHour": 3,
+   "latestHour": null,
    "since": null
   },
   {
    "name": "אדיר",
    "title": "",
-   "hours": 2,
-   "sessions": 1,
+   "hours": 0,
+   "sessions": 0,
    "online": false,
    "game": "",
    "daysAway": 0,
-   "latestHour": 18,
+   "latestHour": null,
    "since": null
   },
   {
    "name": "נהוראי",
    "title": "",
-   "hours": 5.6,
-   "sessions": 4,
+   "hours": 0,
+   "sessions": 0,
    "online": false,
    "game": "",
    "daysAway": 0,
-   "latestHour": 0,
+   "latestHour": null,
    "since": null
   },
   {
@@ -253,15 +253,18 @@
    }
   },
   {
-   "week": "2026-12-06",
-   "hours": {
-    "נהוראי": 2
-   }
-  },
-  {
    "week": "2026-11-29",
    "hours": {
     "נהוראי": 0.6
+   }
+  },
+  {
+   "week": "2026-12-06",
+   "hours": {
+    "אסף": 3.5,
+    "מלאכי": 6.7,
+    "נהוראי": 5.6,
+    "אדיר": 2
    }
   }
  ],
@@ -269,60 +272,10 @@
   {
    "day": 0,
    "hours": {
-    "אסף": 1.3,
+    "אסף": 0,
     "מלאכי": 0,
     "אדיר": 0,
     "נהוראי": 0,
-    "אושרי": 0
-   }
-  },
-  {
-   "day": 1,
-   "hours": {
-    "אסף": 2.5,
-    "מלאכי": 1.8,
-    "אדיר": 0,
-    "נהוראי": 1.8,
-    "אושרי": 0
-   }
-  },
-  {
-   "day": 2,
-   "hours": {
-    "אסף": 2.8,
-    "מלאכי": 6.6,
-    "אדיר": 0,
-    "נהוראי": 2.9,
-    "אושרי": 0
-   }
-  },
-  {
-   "day": 3,
-   "hours": {
-    "אסף": 3.4,
-    "מלאכי": 6.6,
-    "אדיר": 0,
-    "נהוראי": 5.5,
-    "אושרי": 0
-   }
-  },
-  {
-   "day": 4,
-   "hours": {
-    "אסף": 3.4,
-    "מלאכי": 6.6,
-    "אדיר": 1.9,
-    "נהוראי": 5.5,
-    "אושרי": 0
-   }
-  },
-  {
-   "day": 5,
-   "hours": {
-    "אסף": 3.4,
-    "מלאכי": 6.6,
-    "אדיר": 1.9,
-    "נהוראי": 5.5,
     "אושרי": 0
    }
   }
@@ -339,87 +292,35 @@
  "shabbatOut": 1797088733707,
  "shabbatNow": false,
  "lastWeek": {
-  "week": "2026-11-29",
-  "endedAt": 1796486631593,
+  "week": "2026-12-06",
+  "endedAt": 1796996922172,
   "members": [
    {
-    "name": "אושרי",
-    "hours": 25.4,
-    "sessions": 7,
-    "latestHour": 22
-   },
-   {
     "name": "מלאכי",
-    "hours": 23.5,
-    "sessions": 9,
-    "latestHour": 4
+    "hours": 6.7,
+    "sessions": 3,
+    "latestHour": 3
    },
    {
     "name": "נהוראי",
-    "hours": 23,
-    "sessions": 7,
-    "latestHour": 2
+    "hours": 5.6,
+    "sessions": 4,
+    "latestHour": 0
    },
    {
     "name": "אסף",
-    "hours": 14.6,
-    "sessions": 21,
+    "hours": 3.5,
+    "sessions": 4,
     "latestHour": 1
    },
    {
     "name": "אדיר",
-    "hours": 3.7,
+    "hours": 2,
     "sessions": 1,
-    "latestHour": 17
+    "latestHour": 18
    }
   ],
-  "pairs": [
-   {
-    "a": "מלאכי",
-    "b": "אושרי",
-    "hours": 6.1
-   },
-   {
-    "a": "אסף",
-    "b": "נהוראי",
-    "hours": 4.7
-   },
-   {
-    "a": "מלאכי",
-    "b": "אסף",
-    "hours": 3.6
-   },
-   {
-    "a": "אדיר",
-    "b": "אושרי",
-    "hours": 3.2
-   },
-   {
-    "a": "אסף",
-    "b": "אושרי",
-    "hours": 3.2
-   },
-   {
-    "a": "נהוראי",
-    "b": "אושרי",
-    "hours": 3
-   },
-   {
-    "a": "מלאכי",
-    "b": "נהוראי",
-    "hours": 2.9
-   },
-   {
-    "a": "אדיר",
-    "b": "אסף",
-    "hours": 1.8
-   },
-   {
-    "a": "מלאכי",
-    "b": "אדיר",
-    "hours": 0.1
-   }
-  ]
+  "pairs": []
  },
- "updated": "2026-12-11T13:46:33.958Z"
+ "updated": "2026-12-11T13:57:09.131Z"
 }
