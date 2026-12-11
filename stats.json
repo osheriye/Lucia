@@ -290,7 +290,7 @@
  ],
  "nextSummary": 1797601663366,
  "shabbatOut": 1797088733707,
- "shabbatNow": false,
+ "shabbatNow": true,
  "lastWeek": {
   "week": "2026-12-06",
   "endedAt": 1796996922172,
@@ -322,5 +322,5 @@
   ],
   "pairs": []
  },
- "updated": "2026-12-11T13:57:09.131Z"
+ "updated": "2026-12-11T14:19:20.223Z"
 }
