@@ -6,11 +6,11 @@
    "title": "",
    "hours": 1.6,
    "sessions": 1,
-   "online": true,
-   "game": "GTA",
+   "online": false,
+   "game": "",
    "daysAway": 0,
    "latestHour": 23,
-   "since": 1797107018315
+   "since": null
   },
   {
    "name": "מלאכי",
@@ -60,7 +60,7 @@
  "pairs": [],
  "heat": [
   [
-   120,
+   121,
    137,
    54,
    0,
@@ -328,5 +328,5 @@
   ],
   "pairs": []
  },
- "updated": "2026-12-12T21:59:16.919Z"
+ "updated": "2026-12-12T22:02:51.565Z"
 }
