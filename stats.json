@@ -49,12 +49,12 @@
    "name": "אושרי",
    "title": "",
    "hours": 0,
-   "sessions": 0,
+   "sessions": 1,
    "online": true,
-   "game": "",
-   "daysAway": 8,
-   "latestHour": null,
-   "since": null
+   "game": "GTA",
+   "daysAway": 0,
+   "latestHour": 17,
+   "since": 1797174979012
   }
  ],
  "pairs": [],
@@ -77,7 +77,7 @@
    160,
    121,
    156,
-   76,
+   77,
    80,
    22,
    0,
@@ -328,5 +328,5 @@
   ],
   "pairs": []
  },
- "updated": "2026-12-13T15:11:03.697Z"
+ "updated": "2026-12-13T15:16:22.620Z"
 }
