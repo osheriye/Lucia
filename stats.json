@@ -16,12 +16,12 @@
    "name": "מלאכי",
    "title": "",
    "hours": 6.7,
-   "sessions": 2,
-   "online": false,
-   "game": "",
+   "sessions": 3,
+   "online": true,
+   "game": "GTA",
    "daysAway": 0,
-   "latestHour": 19,
-   "since": null
+   "latestHour": 0,
+   "since": 1797287536395
   },
   {
    "name": "אדיר",
@@ -123,7 +123,7 @@
    114
   ],
   [
-   43,
+   44,
    88,
    120,
    86,
@@ -359,5 +359,5 @@
   ],
   "pairs": []
  },
- "updated": "2026-12-14T22:10:07.926Z"
+ "updated": "2026-12-14T22:32:19.772Z"
 }
