@@ -17,11 +17,11 @@
    "title": "",
    "hours": 6.7,
    "sessions": 2,
-   "online": true,
-   "game": "GTA",
+   "online": false,
+   "game": "",
    "daysAway": 0,
    "latestHour": 19,
-   "since": 1797250964198
+   "since": null
   },
   {
    "name": "אדיר",
@@ -116,7 +116,7 @@
    152,
    229,
    143,
-   88,
+   89,
    31,
    58,
    108,
@@ -349,5 +349,5 @@
   ],
   "pairs": []
  },
- "updated": "2026-12-14T17:05:13.658Z"
+ "updated": "2026-12-14T17:08:49.034Z"
 }
