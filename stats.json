@@ -28,8 +28,8 @@
    "title": "",
    "hours": 0,
    "sessions": 0,
-   "online": false,
-   "game": "",
+   "online": true,
+   "game": "EA SPORTS FC 27",
    "daysAway": 6,
    "latestHour": null,
    "since": null
@@ -37,7 +37,7 @@
   {
    "name": "נהוראי",
    "title": "",
-   "hours": 0,
+   "hours": 0.1,
    "sessions": 1,
    "online": true,
    "game": "GTA",
@@ -168,7 +168,7 @@
    178,
    130,
    58,
-   70,
+   73,
    116,
    52,
    0,
@@ -316,7 +316,7 @@
     "אסף": 4.1,
     "מלאכי": 9.6,
     "אדיר": 0,
-    "נהוראי": 0,
+    "נהוראי": 0.1,
     "אושרי": 1
    }
   }
@@ -369,5 +369,5 @@
   ],
   "pairs": []
  },
- "updated": "2026-12-16T17:33:01.363Z"
+ "updated": "2026-12-16T17:36:13.312Z"
 }
