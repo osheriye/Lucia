@@ -8,7 +8,7 @@
    "sessions": 4,
    "online": false,
    "game": "",
-   "daysAway": 1,
+   "daysAway": 2,
    "latestHour": 23,
    "since": null
   },
@@ -369,5 +369,5 @@
   ],
   "pairs": []
  },
- "updated": "2026-12-16T19:04:28.710Z"
+ "updated": "2026-12-16T19:59:31.365Z"
 }
