@@ -41,7 +41,7 @@
    "sessions": 0,
    "online": false,
    "game": "",
-   "daysAway": 1,
+   "daysAway": 2,
    "latestHour": null,
    "since": null
   },
@@ -348,5 +348,5 @@
    }
   ]
  },
- "updated": "2026-12-18T18:19:38.045Z"
+ "updated": "2026-12-18T18:34:25.278Z"
 }
