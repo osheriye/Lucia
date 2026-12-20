@@ -29,7 +29,7 @@
    "hours": 0,
    "sessions": 0,
    "online": true,
-   "game": "",
+   "game": "EA SPORTS FC 27",
    "daysAway": 9,
    "latestHour": null,
    "since": null
@@ -38,12 +38,12 @@
    "name": "נהוראי",
    "title": "",
    "hours": 0,
-   "sessions": 0,
-   "online": false,
-   "game": "",
-   "daysAway": 3,
-   "latestHour": null,
-   "since": null
+   "sessions": 1,
+   "online": true,
+   "game": "GTA",
+   "daysAway": 0,
+   "latestHour": 18,
+   "since": 1797782492920
   },
   {
    "name": "אושרי",
@@ -78,7 +78,7 @@
    164,
    156,
    163,
-   156,
+   158,
    41,
    0,
    7,
@@ -348,5 +348,5 @@
    }
   ]
  },
- "updated": "2026-12-20T15:59:28.405Z"
+ "updated": "2026-12-20T16:02:39.626Z"
 }
