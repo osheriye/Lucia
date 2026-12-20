@@ -4,7 +4,7 @@
   {
    "name": "אסף",
    "title": "",
-   "hours": 5.4,
+   "hours": 5.5,
    "sessions": 8,
    "online": true,
    "game": "GTA",
@@ -28,8 +28,8 @@
    "title": "",
    "hours": 0,
    "sessions": 0,
-   "online": true,
-   "game": "EA SPORTS FC 27",
+   "online": false,
+   "game": "",
    "daysAway": 10,
    "latestHour": null,
    "since": null
@@ -83,7 +83,7 @@
    0,
    7,
    93,
-   128
+   133
   ],
   [
    77,
@@ -348,5 +348,5 @@
    }
   ]
  },
- "updated": "2026-12-20T21:09:13.975Z"
+ "updated": "2026-12-20T21:13:27.974Z"
 }
