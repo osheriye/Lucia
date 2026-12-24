@@ -5,12 +5,12 @@
    "name": "אסף",
    "title": "",
    "hours": 11,
-   "sessions": 16,
-   "online": false,
-   "game": "",
+   "sessions": 17,
+   "online": true,
+   "game": "GTA",
    "daysAway": 0,
    "latestHour": 1,
-   "since": null
+   "since": 1798142118566
   },
   {
    "name": "מלאכי",
@@ -185,7 +185,7 @@
    173,
    150,
    159,
-   150,
+   152,
    196,
    156
   ],
@@ -388,5 +388,5 @@
    }
   ]
  },
- "updated": "2026-12-24T16:56:55.298Z"
+ "updated": "2026-12-24T19:55:21.664Z"
 }
