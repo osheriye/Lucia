@@ -30,7 +30,7 @@
    "sessions": 0,
    "online": false,
    "game": "",
-   "daysAway": 20,
+   "daysAway": 21,
    "latestHour": null,
    "since": null
   },
@@ -41,7 +41,7 @@
    "sessions": 0,
    "online": false,
    "game": "",
-   "daysAway": 10,
+   "daysAway": 11,
    "latestHour": null,
    "since": null
   },
@@ -372,5 +372,5 @@
   ],
   "pairs": []
  },
- "updated": "2026-12-31T16:45:46.167Z"
+ "updated": "2026-12-31T16:56:20.840Z"
 }
